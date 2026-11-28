@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.yg.game2048",
+    "restype": "quick_app",
+    "name": "2048",
+    "description": "一个用于技术验证的小游戏，界面简洁流畅，实物其实比预览好",
+    "preview": [
+      "media/3963.png",
+      "media/3970.png",
+      "media/3971.png"
+    ],
+    "icon": "media/3974.png",
+    "cover": "media/3978.png",
+    "author": [
+      {
+        "name": "sinmy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.yg.game2048.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
