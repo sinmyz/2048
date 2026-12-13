@@ -3,7 +3,7 @@
     "id": "com.yg.game2048",
     "restype": "quick_app",
     "name": "2048",
-    "description": "一个用于技术验证的小游戏，界面简洁流畅，实物其实比预览好\n更新日志：增加了一些机型的支持\n注意：除s3外未经过真机测试，如有bug请评论反馈",
+    "description": "2048 · 手表版在表盘上滑动，把相同数字合并，一路推到 2048。玩法向四个方向滑动屏幕，所有方块会一起移动。相同数字的方块相撞就会翻倍：2+2=4，4+4=8，依次翻倍，直到 2048。每滑动一次，空位会随机出现一个 2 或一个 4。棋盘塞满又凑不出相同数字的方块时，游戏结束。\nv1.4.0更新日志：\n1.适配s5，band11\n2.尝试修复手环出现的显示问题\n4.修复已知问题，提升产品性能\n3.计数模式改为历史最高分",
     "preview": [
       "media/3963.png",
       "media/3970.png",
@@ -18,37 +18,63 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/iEW7Vg5f7W",
+      "icon": "chat"
+    },
+    {
+      "title": "我的github仓库",
+      "url": "https://github.com/sinmyz",
+      "icon": "github-logo"
+    },
+    {
+      "title": "捐赠开发者",
+      "url": "https://afdian.com/a/hisinmy",
+      "icon": "link"
+    }
+  ],
   "downloads": {
     "xmws3": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.yg.game2048.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.4.0",
+      "file_name": "downloads/2048-s3-466x466-v1.4.0.rpk",
+      "versionCode": 6
     },
     "xmb9": {
-      "version": "1.3.1",
-      "file_name": "downloads/com.yg.game2048-band9-192x490-v1.3.1.rpk",
-      "versionCode": 5
+      "version": "1.4.0",
+      "file_name": "downloads/2048-band9-192x490-v1.4.0.rpk",
+      "versionCode": 6
     },
     "xmrw5": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.yg.game2048-rw5-432x514.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/2048-rw5-432x514-v1.4.0.rpk",
+      "versionCode": 6
     },
     "xmb10": {
-      "version": "1.3.1",
-      "file_name": "downloads/com.yg.game2048-band10-212x520-v1.3.1.rpk",
-      "versionCode": 5
+      "version": "1.4.0",
+      "file_name": "downloads/2048-band10-212x520-v1.4.0.rpk",
+      "versionCode": 6
     },
     "xmrw6": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.yg.game2048-rw6-432x514.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/2048-rw6-432x514-v1.4.0.rpk",
+      "versionCode": 6
     },
     "xmws4": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.yg.game2048-s4-466x466.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/2048-s4-466x466-v1.4.0.rpk",
+      "versionCode": 6
+    },
+    "xmb11": {
+      "version": "1.4.0",
+      "file_name": "downloads/2048-band11-212x520-v1.4.0.rpk",
+      "versionCode": 6
+    },
+    "xmws5": {
+      "version": "1.4.0",
+      "file_name": "downloads/2048-s5-480x480-v1.4.0.rpk",
+      "versionCode": 6
     }
   },
   "ext": {}
